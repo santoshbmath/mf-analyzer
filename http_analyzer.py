@@ -42,9 +42,8 @@ class HttpMutualFundAnalyzer:
             
             # List of free models to try
             models_to_try = [
-                "deepseek/deepseek-r1:free",
-                "qwen/qwen3-8b:free",
-                "google/gemma-2-9b-it:free"
+                "deepseek/deepseek-v4-flash:free",
+                "google/gemma-4-31b-it:free"
             ]
             
             for model in models_to_try:
